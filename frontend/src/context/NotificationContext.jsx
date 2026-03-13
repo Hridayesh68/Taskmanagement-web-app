@@ -27,7 +27,7 @@ export function NotificationProvider({ children }) {
       return;
     }
 
-    const wsUrl = "http://localhost:5000";
+    const wsUrl = "https://taskmanagement-web-app.onrender.com";
     const newSocket = io(wsUrl, {
       withCredentials: true,
     });
